@@ -7,7 +7,7 @@ terraform {
   }
 
   backend "s3" {
-    bucket = "aluruarumullaa2"
+    bucket = "bunny-bucket2-1"
     key    = "ecr/terraform.tfstate"
     region = "us-east-1"
   }
