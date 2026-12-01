@@ -39,7 +39,7 @@ pipeline {
             steps {
                 script {
                     sh '''
-                    aws ecr get-login-password --region us-east-1 | docker login --username AWS --password-stdin 242201296943.dkr.ecr.us-east-1.amazonaws.com
+                    aws ecr get-login-password --region us-east-1 | docker login --username AWS --password-stdin 668356334247.dkr.ecr.us-east-1.amazonaws.com
                     docker tag adservice:latest 668356334247.dkr.ecr.us-east-1.amazonaws.com/adservice:${BUILD_NUMBER}
                     docker push 668356334247.dkr.ecr.us-east-1.amazonaws.com/adservice:${BUILD_NUMBER}
                     '''

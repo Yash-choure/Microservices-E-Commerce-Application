@@ -28,7 +28,7 @@ pipeline {
                 script {
                     sh '''
                     #Retrieve an authentication token and authenticate your Docker client to your registry. Use the AWS CLI:
-                    aws ecr get-login-password --region us-east-1 | docker login --username AWS --password-stdin 242201296943.dkr.ecr.us-east-1.amazonaws.com
+                    aws ecr get-login-password --region us-east-1 | docker login --username AWS --password-stdin 668356334247.dkr.ecr.us-east-1.amazonaws.com
 
                     #After the build completes, tag your image so you can push the image to this repository:
                     docker tag recommendationservice:latest 668356334247.dkr.ecr.us-east-1.amazonaws.com/recommendationservice:${BUILD_NUMBER}
