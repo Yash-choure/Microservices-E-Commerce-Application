@@ -28,7 +28,7 @@ spec:
               - ALL
           privileged: false
           readOnlyRootFilesystem: true
-        image: 668356334247.dkr.ecr.us-east-1.amazonaws.com/recommendationservice:1
+        image: 668356334247.dkr.ecr.us-east-1.amazonaws.com/recommendationservice:3
         ports:
         - containerPort: 8080
         readinessProbe:
