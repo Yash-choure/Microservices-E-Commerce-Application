@@ -27,7 +27,7 @@ spec:
               - ALL
           privileged: false
           readOnlyRootFilesystem: true
-        image: 668356334247.dkr.ecr.us-east-1.amazonaws.com/shippingservice:2
+        image: 668356334247.dkr.ecr.us-east-1.amazonaws.com/shippingservice:3
         ports:
         - containerPort: 50051
         env:
