@@ -4,10 +4,7 @@ A complete **e-commerce platform made of 11 microservices**, deployed on **Amazo
 
 ## 🎥 Demo
 
-<video controls width="100%">
-  <source src="https://raw.githubusercontent.com/Yash-choure/Microservices-E-Commerce-Application/master/docs/Demo.mp4" type="video/mp4">
-  Your browser does not support embedded videos. [Watch the demo video](https://raw.githubusercontent.com/Yash-choure/Microservices-E-Commerce-Application/master/docs/Demo.mp4).
-</video>
+▶️ [Watch the demo video (MP4)](docs/Demo.mp4)
 
 ---
 
@@ -108,7 +105,7 @@ Supporting component: **`redis-cart`**, the in-cluster data store for the cart.
 
 ### ⚙️ Jenkins — CI/CD pipelines
 | Jenkins dashboard with all pipeline jobs
-|:--:|:--:|
+
 | ![Jenkins dashboard](docs/Jenkins.png) |
 
 
@@ -120,10 +117,12 @@ Supporting component: **`redis-cart`**, the in-cluster data store for the cart.
 
 ### ☸️ Amazon EKS — Kubernetes cluster
 | EKS cluster in AWS Console |
+
 | ![EKS cluster](docs/CLuster.png) | 
 
 ### 🔁 Argo CD — GitOps delivery
 | Applications Synced and Healthy |
+
 | ![Argo CD apps](docs/argocd.png) | 
 ### 🧪 Kubernetes — workloads running
 ![Pods and services](docs/ec2.png)
@@ -133,7 +132,6 @@ Supporting component: **`redis-cart`**, the in-cluster data store for the cart.
 
 ### 🌐 The live store
 | Home page |
-|:--:|:--:|
 | ![Home page](docs/Homepage.png) |
 ---
 
