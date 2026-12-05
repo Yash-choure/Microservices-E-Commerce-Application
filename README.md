@@ -4,7 +4,11 @@ A complete **e-commerce platform made of 11 microservices**, deployed on **Amazo
 
 ## 🎥 Demo
 
-▶️ [Watch the demo video (MP4)](docs/Demo.mp4)
+▶️ [Watch the demo video (MP4)](
+
+https://github.com/user-attachments/assets/4ddf4181-7175-4441-bff4-1aafcf9c342e
+
+)
 
 ---
 
