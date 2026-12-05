@@ -4,8 +4,10 @@ A complete **e-commerce platform made of 11 microservices**, deployed on **Amazo
 
 ## 🎥 Demo
 
-<!-- Drag-and-drop your .mp4 here while editing on GitHub, or keep it in docs/video/ and use the link below. -->
-▶️ [Watch the demo video](docs/Demo.mp4)
+<video controls width="100%">
+  <source src="https://raw.githubusercontent.com/Yash-choure/Microservices-E-Commerce-Application/master/docs/Demo.mp4" type="video/mp4">
+  Your browser does not support embedded videos. [Watch the demo video](https://raw.githubusercontent.com/Yash-choure/Microservices-E-Commerce-Application/master/docs/Demo.mp4).
+</video>
 
 ---
 
@@ -105,14 +107,10 @@ Supporting component: **`redis-cart`**, the in-cluster data store for the cart.
 ## 📸 Screenshots
 
 ### ⚙️ Jenkins — CI/CD pipelines
-| Jenkins dashboard with all pipeline jobs | Service pipeline stage view |
+| Jenkins dashboard with all pipeline jobs
 |:--:|:--:|
 | ![Jenkins dashboard](docs/Jenkins.png) |
 
-### 🏗️ Terraform — infrastructure created by Jenkins
-| Jenkins pipeline creating EKS | Terraform apply output |
-|:--:|:--:|
-| ![EKS pipeline](docs/images/03-jenkins-eks-pipeline.png) | ![Terraform apply](docs/images/04-terraform-apply.png) |
 
 ### 🪣 AWS S3 — Terraform state
 ![S3 bucket](docs/tfstatefile.png)
@@ -121,13 +119,11 @@ Supporting component: **`redis-cart`**, the in-cluster data store for the cart.
 ![ECR repositories](docs/ECR.png)
 
 ### ☸️ Amazon EKS — Kubernetes cluster
-| EKS cluster in AWS Console | Worker nodes |
-|:--:|:--:|
+| EKS cluster in AWS Console |
 | ![EKS cluster](docs/CLuster.png) | 
 
 ### 🔁 Argo CD — GitOps delivery
-| Applications Synced and Healthy | Application resource tree |
-|:--:|:--:|
+| Applications Synced and Healthy |
 | ![Argo CD apps](docs/argocd.png) | 
 ### 🧪 Kubernetes — workloads running
 ![Pods and services](docs/ec2.png)
@@ -136,10 +132,9 @@ Supporting component: **`redis-cart`**, the in-cluster data store for the cart.
 ![Grafana dashboard](docs/Grafana.png)
 
 ### 🌐 The live store
-| Home page | Checkout / order confirmation |
+| Home page |
 |:--:|:--:|
-| ![Home page](docs/Homepage.png) | ![Order confirmation](docs/images/12-store-order.png) |
-
+| ![Home page](docs/Homepage.png) |
 ---
 
 ## 💡 Key Learnings
